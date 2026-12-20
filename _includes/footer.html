@@ -4,7 +4,6 @@
     <div class="footer-links">
       {% if site.data.profile.email != empty %}<a href="mailto:{{ site.data.profile.email | escape }}">Email</a>{% endif %}
       {% for link in site.data.profile.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}
-      {% if site.data.profile.blog_url != empty %}<a href="{{ site.data.profile.blog_url | escape }}">Personal blog</a>{% endif %}
     </div>
   </div>
 </footer>
