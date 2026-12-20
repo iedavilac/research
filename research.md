@@ -16,10 +16,24 @@ tell us about a theory across scales.
 ## Past and current research
 
 {% for theme in site.data.research %}
-<section class="research-theme">
-  <h3>{{ theme.title | escape }}</h3>
-  {{ theme.summary | markdownify }}
-  {% if theme.url and theme.url != empty %}<a class="text-link" href="{{ theme.url | relative_url }}">Read the paper</a>{% endif %}
+<section class="research-theme{% if theme.figures.size > 0 %} research-theme-with-figures{% endif %}">
+  <div class="research-theme-copy">
+    <h3>{{ theme.title | escape }}</h3>
+    {{ theme.summary | markdownify }}
+    {% if theme.url and theme.url != empty %}<a class="text-link" href="{{ theme.url | relative_url }}">Read the paper</a>{% endif %}
+  </div>
+  {% if theme.figures.size > 0 %}
+  <div class="research-figures">
+    {% for figure in theme.figures %}
+    <figure class="research-figure">
+      <a href="{{ figure.original | relative_url }}" aria-label="View full-size {{ figure.caption | escape }}{% if figure.original contains '.pdf' %} (PDF){% endif %}">
+        <img src="{{ figure.image | relative_url }}" alt="{{ figure.alt | escape }}" loading="lazy">
+      </a>
+      <figcaption>{{ figure.caption | escape }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
 </section>
 {% endfor %}
 

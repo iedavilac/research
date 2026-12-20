@@ -45,6 +45,10 @@ img { display: block; max-width: 100%; height: auto; }
 .wordmark { display: inline-flex; align-items: center; gap: 14px; font-size: .9375rem; font-weight: 600; color: var(--ink); text-decoration: none; }
 .monogram { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--monogram-border); font: 1.375rem var(--serif); }
 .site-nav { display: flex; flex-wrap: wrap; gap: 28px; }
+.profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.profile-links a { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-size: .875rem; line-height: 1.4; text-decoration: none; }
+.profile-links a:hover { color: var(--accent); text-decoration: underline; }
+.profile-links img { width: 20px; height: 20px; object-fit: contain; flex: none; }
 .theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 42px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 3px; color: var(--text); background: transparent; font: .875rem var(--sans); cursor: pointer; }
 .theme-toggle[hidden] { display: none; }
 .theme-toggle:hover { border-color: var(--accent); color: var(--ink); }
@@ -56,13 +60,14 @@ img { display: block; max-width: 100%; height: auto; }
 .hero h1 { margin-bottom: 26px; font-size: clamp(3rem, 5.8vw, 4.75rem); line-height: 1.05; letter-spacing: -.045em; }
 .hero h1 span { display: block; }
 .hero-introduction { max-width: 490px; font-size: 1.125rem; }
-.affiliation { color: var(--muted); font-size: 1rem; }
+.profile-details { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-bottom: 1.1rem; }
+.affiliation { color: var(--muted); font-size: 1rem; margin: 0; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; margin-top: 32px; }
 .button { display: inline-block; padding: 12px 22px; background: var(--ink); border: 1px solid var(--ink); border-radius: 3px; color: var(--button-text); text-decoration: none; font-size: .9375rem; font-weight: 500; }
 .button:hover { color: var(--button-text); background: var(--accent); border-color: var(--accent); }
 .text-link { font-size: .9375rem; font-weight: 500; }
 .hero-art { max-width: 430px; justify-self: end; }
-:root[data-theme="dark"] .hero-art img { filter: invert(1) hue-rotate(180deg); opacity: .85; border-radius: 50%; }
+.hero-art img { border-radius: 50%; }
 .home-overview { display: grid; grid-template-columns: 1fr 1.25fr; gap: 70px; padding-block: 48px 60px; border-top: 1px solid var(--line); }
 .home-overview .eyebrow { margin-bottom: 14px; }
 .home-overview h2 { max-width: 280px; margin-bottom: 0; }
@@ -88,6 +93,13 @@ img { display: block; max-width: 100%; height: auto; }
 .prose th, .prose td { text-align: left; border-bottom: 1px solid var(--line); padding: 10px; }
 .empty-state { border-top: 1px solid var(--line); padding-block: 28px; color: var(--muted); }
 .research-theme { padding-block: 28px; border-top: 1px solid var(--line); }
+.research-theme-with-figures { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 36%); gap: 32px; align-items: start; }
+.research-figures { display: grid; gap: 22px; }
+.research-figure { margin: 0; }
+.research-figure a { display: block; padding: 8px; border: 1px solid var(--line); border-radius: 3px; background: #fff; }
+.research-figure a:hover { border-color: var(--accent); }
+.prose .research-figure img { width: 100%; height: auto; margin: 0; }
+.research-figure figcaption { margin-top: 7px; color: var(--muted); font-size: .875rem; line-height: 1.4; }
 .research-theme h2 { margin-bottom: 18px; }
 .publication { padding-block: 26px; border-top: 1px solid var(--line); }
 .publication h3 { margin-bottom: 12px; line-height: 1.35; }
@@ -124,6 +136,8 @@ img { display: block; max-width: 100%; height: auto; }
   .home-overview h2 { max-width: none; }
   h2 { font-size: 1.75rem; }
   .page-content { padding-block: 46px 60px; }
+  .research-theme-with-figures { grid-template-columns: 1fr; gap: 24px; }
+  .research-figures { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
   .section-heading { display: block; margin-bottom: 26px; }
   .section-heading h2 { margin-bottom: 14px; }
   .footer-inner { display: block; padding-block: 26px; }

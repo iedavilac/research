@@ -7,9 +7,19 @@ layout: default
   <div class="hero-copy">
     <p class="eyebrow">{% if profile.role != empty %}{{ profile.role | escape }}{% else %}Academic website{% endif %}</p>
     <h1 id="intro-title"><span>{{ profile.given_name | escape }}</span><span>{{ profile.family_name | escape }}</span></h1>
-    {% if profile.affiliation != empty %}
-    <p class="affiliation">{% if profile.affiliation_url != empty %}<a href="{{ profile.affiliation_url | escape }}">{{ profile.affiliation | escape }}</a>{% else %}{{ profile.affiliation | escape }}{% endif %}{% if profile.location != empty %} · {{ profile.location | escape }}{% endif %}</p>
-    {% elsif profile.location != empty %}<p class="affiliation">{{ profile.location | escape }}</p>{% endif %}
+    {% assign profile_links = profile.links | where_exp: "link", "link.icon" %}
+    <div class="profile-details">
+      {% if profile.affiliation != empty %}
+      <p class="affiliation">{% if profile.affiliation_url != empty %}<a href="{{ profile.affiliation_url | escape }}">{{ profile.affiliation | escape }}</a>{% else %}{{ profile.affiliation | escape }}{% endif %}{% if profile.location != empty %} · {{ profile.location | escape }}{% endif %}</p>
+      {% elsif profile.location != empty %}<p class="affiliation">{{ profile.location | escape }}</p>{% endif %}
+      {% if profile_links.size > 0 %}
+      <nav class="profile-links" aria-label="Academic profiles">
+        {% for link in profile_links %}
+        <a href="{{ link.url | escape }}"><img src="{{ link.icon | relative_url }}" alt="" width="20" height="20"><span>{{ link.label | escape }}</span></a>
+        {% endfor %}
+      </nav>
+      {% endif %}
+    </div>
     <div class="hero-introduction">{% if profile.introduction != empty %}{{ profile.introduction | markdownify }}{% else %}<p>Research, publications, and academic background.</p>{% endif %}</div>
     <div class="hero-actions">
       <a class="button" href="{{ '/research/' | relative_url }}">Explore research</a>
@@ -17,7 +27,7 @@ layout: default
     </div>
   </div>
   <div class="hero-art" aria-hidden="true">
-    <img src="{{ '/assets/images/contours.svg' | relative_url }}" alt="" width="480" height="480">
+    <img src="{{ '/assets/images/profile.jpeg' | relative_url }}" alt="" width="480" height="480">
   </div>
 </section>
 

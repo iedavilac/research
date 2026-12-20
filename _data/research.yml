@@ -14,6 +14,11 @@
     term yields the global Jones index for any finite Rényi index. This work
     was published in the *Journal of High Energy Physics* in 2026.
   url: "https://doi.org/10.1007/JHEP06(2026)241"
+  figures:
+    - image: "/assets/images/sub2.png"
+      original: "/assets/images/sub2.png"
+      alt: "Diagram of submodels connected by arrows, grouped by index values."
+      caption: "Submodel diagram"
 - title: "Symmetry-resolved entanglement at finite density"
   summary: |-
     With Francesco Gentile, Diego Pontello and Erik Tonni, I studied a free
@@ -28,6 +33,11 @@
     results indicate that both entropy contributions increase with the
     dimensionless interval size. The work is available as a preprint.
   url: "https://arxiv.org/abs/2612.20966"
+  figures:
+    - image: "/assets/images/Sq_small_large_eta_all_mod_corrected.png"
+      original: "/assets/images/Sq_small_large_eta_all_mod_corrected.pdf"
+      alt: "Plot of S(q) against eta for several values of q, with analytic approximations and a small-eta inset."
+      caption: "Symmetry-resolved entropy across particle-number sectors"
 - title: "Geometric Rényi divergence"
   summary: |-
     In ongoing work with Giuseppe Policastro, connected to my November–December

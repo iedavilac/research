@@ -9,7 +9,7 @@ location: "Trieste, Italy"
 email: "idavilac@sissa.it"
 introduction: >-
   I am a PhD candidate in the joint ICTP–SISSA programme in Statistical Physics,
-  supervised by Erik Tonni. I study how quantum information measures reveal
+  supervised by [Erik Tonni](https://inspirehep.net/authors/1028903). I study how quantum information measures reveal
   the symmetries and algebraic structure of quantum field theories.
   I expect to complete my PhD in September 2027.
 research_summary: >-
@@ -22,6 +22,8 @@ cv_updated: ""
 blog_url: "https://iedavilac.github.io/"
 links:
   - label: "INSPIRE-HEP"
+    icon: "/assets/images/inspire-icon.ico"
     url: "https://inspirehep.net/authors/3129436"
   - label: "ORCID"
+    icon: "/assets/images/orcid-icon.png"
     url: "https://orcid.org/0009-0000-6864-3078"
