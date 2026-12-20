@@ -1,0 +1,17 @@
+---
+title: Publications
+permalink: /publications/
+description: "Publications and preprints by Isaí E. Dávila-Cuba."
+---
+{% if site.data.publications.size > 0 %}
+{% assign years = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+{% for year in years %}
+<section class="publication-year" aria-labelledby="year-{{ year.name }}">
+  <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+  {% for paper in year.items %}{% include publication.html paper=paper %}{% endfor %}
+</section>
+{% endfor %}
+{% else %}
+<div class="empty-state"><p>The publication list will be available here soon.</p></div>
+{% endif %}
+

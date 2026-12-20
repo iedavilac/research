@@ -1,0 +1,11 @@
+<article class="publication">
+  <div class="publication-meta">{{ include.paper.year }}{% if include.paper.venue and include.paper.venue != empty %}<span aria-hidden="true"> · </span>{{ include.paper.venue | escape }}{% endif %}</div>
+  <h3>{{ include.paper.title | escape }}</h3>
+  {% if include.paper.authors and include.paper.authors != empty %}<p class="publication-authors">{{ include.paper.authors | escape }}</p>{% endif %}
+  {% if include.paper.links.size > 0 %}
+  <ul class="paper-links" aria-label="Links for {{ include.paper.title | escape }}">
+    {% for link in include.paper.links %}<li><a href="{{ link.url | relative_url }}">{{ link.label | escape }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+</article>
+

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#dce5eb" stroke-width=".6"/></pattern>
+    <path id="contour" d="M112 195C112 113 194 58 278 79C361 99 391 163 351 227C317 283 374 326 311 366C251 404 147 370 124 310C103 255 112 241 112 195Z"/>
+    <clipPath id="circle"><circle cx="240" cy="240" r="218"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <circle cx="240" cy="240" r="218" fill="#f1f5f7"/>
+    <path fill="url(#grid)" d="M0 0h480v480H0z"/>
+    <g stroke="#416d88" stroke-width="1.2">
+      <use href="#contour" transform="translate(240 240) scale(1.34) translate(-240 -240)" opacity=".22"/>
+      <use href="#contour" transform="translate(240 240) scale(1.22) translate(-240 -240)" opacity=".3"/>
+      <use href="#contour" transform="translate(240 240) scale(1.10) translate(-240 -240)" opacity=".4"/>
+      <use href="#contour" opacity=".5"/>
+      <use href="#contour" transform="translate(240 240) scale(.88) translate(-240 -240)" opacity=".6"/>
+      <use href="#contour" transform="translate(240 240) scale(.76) translate(-240 -240)" opacity=".7"/>
+      <use href="#contour" transform="translate(240 240) scale(.64) translate(-240 -240)" opacity=".8"/>
+      <use href="#contour" transform="translate(240 240) scale(.52) translate(-240 -240)" opacity=".9"/>
+      <use href="#contour" transform="translate(240 240) scale(.40) translate(-240 -240)"/>
+      <use href="#contour" transform="translate(240 240) scale(.28) translate(-240 -240)"/>
+      <use href="#contour" transform="translate(240 240) scale(.16) translate(-240 -240)"/>
+    </g>
+  </g>
+</svg>
+

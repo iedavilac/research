@@ -1,0 +1,42 @@
+# Research summaries adapted from the supplied research statement.
+# Keep established results separate from ongoing work and future plans.
+- title: "The Jones index and Rényi entropies"
+  summary: |-
+    With Valentin Benedetti and Erik Tonni, I studied how entanglement probes
+    the algebraic structure of the Ising conformal field theory and the free
+    Majorana fermion. For two disjoint intervals, the global Jones index
+    quantifies an inclusion of observable algebras associated with a failure
+    of Haag duality.
+
+    Using partition functions on replica Riemann surfaces, we obtained analytic
+    expressions for crossing asymmetries of two-interval Rényi entropies in
+    submodels closed under fusion. In the adjacent-interval limit, the leading
+    term yields the global Jones index for any finite Rényi index. This work
+    was published in the *Journal of High Energy Physics* in 2026.
+  url: "https://doi.org/10.1007/JHEP06(2026)241"
+- title: "Symmetry-resolved entanglement at finite density"
+  summary: |-
+    With Francesco Gentile, Diego Pontello and Erik Tonni, I studied a free
+    spinless fermionic Schrödinger field at zero temperature and finite density.
+    We resolve the entanglement entropies and spectrum of an interval into
+    U(1) particle-number sectors, separating number and configurational
+    contributions to the entropy.
+
+    We combine numerical analysis of the sine-kernel spectrum with analytic
+    expansions using prolate spheroidal wave functions and the sine-kernel
+    tau function. The quantities are ultraviolet finite, and our numerical
+    results indicate that both entropy contributions increase with the
+    dimensionless interval size. The work is available as a preprint.
+  url: "https://arxiv.org/abs/2612.20966"
+- title: "Geometric Rényi divergence"
+  summary: |-
+    In ongoing work with Giuseppe Policastro, connected to my November–December
+    2026 visit to the Laboratoire de Physique de l’École normale supérieure
+    in Paris, I am exploring geometric Rényi divergence in conformal field
+    theory as a measure of distinguishability between quantum states.
+
+    The project aims to develop a path-integral representation and investigate
+    the free boson CFT, including comparisons between the ground state and
+    states created by operator insertions. It extends my interest from
+    entanglement within a state to information-theoretic comparisons between states.
+  url: ""

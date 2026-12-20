@@ -1,0 +1,27 @@
+# Profile and short homepage copy. Optional empty fields stay hidden.
+name: "Isaí E. Dávila-Cuba"
+given_name: "Isaí E."
+family_name: "Dávila-Cuba"
+role: "PhD candidate · Statistical Physics"
+affiliation: "SISSA"
+affiliation_url: ""
+location: "Trieste, Italy"
+email: "idavilac@sissa.it"
+introduction: >-
+  I am a PhD candidate in the joint ICTP–SISSA programme in Statistical Physics,
+  supervised by Erik Tonni. I study how quantum information measures reveal
+  the symmetries and algebraic structure of quantum field theories.
+  I expect to complete my PhD in September 2027.
+research_summary: >-
+  My work connects entanglement, symmetries, and observable algebras in quantum
+  field theory. I combine analytic and numerical methods, including replica
+  partition functions and spectral techniques, to study conformal field theories
+  and quantum fields at finite density.
+cv_path: "/assets/files/cv.pdf"
+cv_updated: ""
+blog_url: "https://iedavilac.github.io/"
+links:
+  - label: "INSPIRE-HEP"
+    url: "https://inspirehep.net/authors/3129436"
+  - label: "ORCID"
+    url: "https://orcid.org/0009-0000-6864-3078"

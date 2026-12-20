@@ -1,0 +1,20 @@
+# Newest first. Homepage selections preserve this order.
+# Publication status and links follow the supplied PublicationList.pdf.
+- title: "Symmetry resolved entanglement entropies and spectrum in the free Schrödinger field theory at finite density"
+  authors: "I. Davila-Cuba, F. Gentile, D. Pontello and E. Tonni"
+  year: 2026
+  venue: "Preprint · arXiv:2612.20966 [hep-th]"
+  selected: true
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.20966"
+- title: "Jones index from Rényi entropies in the Ising conformal field theory"
+  authors: "V. Benedetti, I. Davila-Cuba and E. Tonni"
+  year: 2026
+  venue: "Journal of High Energy Physics 06 (2026) 241 · Peer-reviewed"
+  selected: true
+  links:
+    - label: "Journal / DOI"
+      url: "https://doi.org/10.1007/JHEP06(2026)241"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2603.13013"

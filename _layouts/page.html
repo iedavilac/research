@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<div class="page-content">
+  <header class="page-heading">
+    <p class="eyebrow">{{ page.eyebrow | default: 'Academic profile' }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.subtitle %}<p class="page-subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+</div>
+

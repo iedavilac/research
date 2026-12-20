@@ -1,0 +1,49 @@
+---
+title: Home
+layout: default
+---
+{% assign profile = site.data.profile %}
+<section class="hero" aria-labelledby="intro-title">
+  <div class="hero-copy">
+    <p class="eyebrow">{% if profile.role != empty %}{{ profile.role | escape }}{% else %}Academic website{% endif %}</p>
+    <h1 id="intro-title"><span>{{ profile.given_name | escape }}</span><span>{{ profile.family_name | escape }}</span></h1>
+    {% if profile.affiliation != empty %}
+    <p class="affiliation">{% if profile.affiliation_url != empty %}<a href="{{ profile.affiliation_url | escape }}">{{ profile.affiliation | escape }}</a>{% else %}{{ profile.affiliation | escape }}{% endif %}{% if profile.location != empty %} · {{ profile.location | escape }}{% endif %}</p>
+    {% elsif profile.location != empty %}<p class="affiliation">{{ profile.location | escape }}</p>{% endif %}
+    <div class="hero-introduction">{% if profile.introduction != empty %}{{ profile.introduction | markdownify }}{% else %}<p>Research, publications, and academic background.</p>{% endif %}</div>
+    <div class="hero-actions">
+      <a class="button" href="{{ '/research/' | relative_url }}">Explore research</a>
+      {% if profile.cv_path != empty %}<a class="text-link" href="{{ profile.cv_path | relative_url }}">Download CV (PDF)</a>{% else %}<a class="text-link" href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>{% endif %}
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <img src="{{ '/assets/images/contours.svg' | relative_url }}" alt="" width="480" height="480">
+  </div>
+</section>
+
+<section class="home-overview" aria-labelledby="overview-title">
+  <div>
+    <p class="eyebrow">Research</p>
+    <h2 id="overview-title">An overview of my work</h2>
+  </div>
+  <div class="overview-copy">
+    {% if profile.research_summary != empty %}{{ profile.research_summary | markdownify }}{% else %}<p>A research overview will be available here soon.</p>{% endif %}
+    <a class="text-link" href="{{ '/research/' | relative_url }}">Research interests</a>
+  </div>
+</section>
+
+{% assign selected = site.data.publications | where: 'selected', true %}
+{% if selected.size > 0 %}
+<section class="selected-papers" aria-labelledby="papers-title">
+  <div class="section-heading"><h2 id="papers-title">Selected publications</h2><a class="text-link" href="{{ '/publications/' | relative_url }}">All publications</a></div>
+  {% for paper in selected limit: 3 %}{% include publication.html paper=paper %}{% endfor %}
+</section>
+{% endif %}
+
+{% if profile.email != empty %}
+<section class="contact-strip" aria-labelledby="contact-title">
+  <h2 id="contact-title">Get in touch</h2>
+  <a href="mailto:{{ profile.email | escape }}">{{ profile.email | escape }}</a>
+</section>
+{% endif %}
+

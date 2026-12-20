@@ -1,0 +1,28 @@
+title: "Isaí E. Dávila-Cuba"
+description: "Isaí E. Dávila-Cuba, PhD candidate in Statistical Physics at SISSA. Research on quantum information, entanglement, and quantum field theory."
+url: "https://iedavilac.github.io"
+baseurl: "/research"
+lang: en
+timezone: Europe/Rome
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+strict_front_matter: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - NOTICE.md
+  - vendor
+  - scripts
+  - .bundle
+  - .gitignore
+
